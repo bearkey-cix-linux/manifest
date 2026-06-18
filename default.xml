@@ -1,6 +1,7 @@
 <manifest>
   <remote name="cix" fetch="https://github.com/cixtech" review="" />
   <remote name="acpica" fetch="https://github.com/acpica" review="" />	
+  <remote name="bearkey" fetch="https://github.com/bearkey-cix-linux" review="" />
   <default revision="master" remote="cix" sync-j="8" sync-c="true" sync-tags="false" />
 
   <project path="bsp/uefi_release/edk2" name="cix_opensource__release__edk2" groups="cix,bios" revision="9075ff075f9956e7dd4089c02c5ee533b17c6740" upstream="cix_p1_dev" base="fb493ac84ebc6860e1690770fb88183effadebfb" />
@@ -10,23 +11,24 @@
   <project path="bsp/uefi_release/edk2-platforms" name="cix_opensource__release__edk2-platforms" groups="cix,bios" revision="ae728f727d773ef7fc38c9da0dc54ad71b5c45cc" upstream="cix_p1_dev" base="8ea6ec38da8812f0703e8845fe639b8845704f96" />
   <project path="bsp/uefi_release/tools/acpica" name="acpica" groups="cix,bios" revision="refs/tags/R2024_12_12" remote="acpica" />
   <project path="bsp/uefi_release/tools/gcc/gcc-arm-10.2-2020.11-x86_64-aarch64-none-elf" name="cix_opensource__toolchain__gcc" groups="cix,bios" revision="bc3f28dea4a736fc8ca9b8e5b2958064c5257b9e" upstream="arm-10.2-2020.11-x86_64-aarch64-none-elf" base="" />
-  <project path="build-scripts" name="linux_repo__cix_build_scripts" groups="cix" revision="refs/tags/p1_v1.0.1" upstream="cix_k6.6.89_2025q4" base="" />
+  <project path="build-scripts" name="linux_repo-cix_build_scripts.git" remote="bearkey" groups="cix" revision="25q4_bq8180_release" upstream="25q4_bq8180_release" base="" />
   <project path="component/cix_opensource/chromium/chromium-cix" name="cix_opensource__chromium-cix" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
   <project path="component/cix_opensource/cix_unit_test" name="cix_opensource__cix_unit_test" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
   <project path="component/cix_opensource/gpu/gpu_kernel" name="cix_opensource__gpu_kernel" groups="cix" revision="refs/tags/p1_r53p0_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
   <project path="component/cix_opensource/isp/isp_driver" name="cix_opensource__isp_driver" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
   <project path="component/cix_opensource/gstreamer-cix" name="cix_opensource__gstreamer-cix" groups="cix" revision="refs/tags/p1_v1.0.1" upstream="cix_k6.6.89_2025q4" base="" />
   <project path="component/cix_opensource/ffmpeg-cix" name="cix_opensource__ffmpeg-cix" groups="cix" revision="refs/tags/p1_v1.0.1" upstream="cix_k6.6.89_2025q4" base="" />
-  <project path="component/cix_opensource/npu/npu_driver" name="cix_opensource__npu_driver" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
+  <project path="component/cix_opensource/npu/npu_driver" name="cix_opensource-npu_driver" remote="bearkey" groups="cix" revision="25q4_bq8180_release" upstream="25q4_bq8180_release" base="" />
   <project path="component/cix_opensource/os" name="linux_repo__cix_os_src" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
   <project path="component/cix_opensource/vpu/vpu_driver" name="cix_opensource__vpu_driver" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
   <project path="component/cix_proprietary" name="cix_proprietary__cix_proprietary" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
-  <project path="debian12" name="linux_repo__cix_debian12" groups="cix" revision="refs/tags/p1_12.11_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
-  <project path="linux" name="cix_opensource__linux" groups="cix" revision="refs/tags/p1_6.6.89_v1.0.0" upstream="cix_k6.6.89_2025q4" base="71e4ec9b2abccce5adecb3b354d0d5003f6f88f2" />
+  <project path="debian12" name="bearkey-cix-linux" remote="bearkey"  groups="cix" revision="25q4_bq8180_release" upstream="25q4_bq8180_release" base="" />
+  <project path="linux" name="cix_opensource-linux" remote="bearkey" groups="cix" revision="25q4_bq8180_release" upstream="25q4_bq8180_release" base="ac841aa0596ba9eb1947fd5a71ed69c7147cedca" />
   <project path="tools/cix_binary" name="tools__cix_binary" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
   <project path="tools/gcc/arm-gnu-toolchain-12.3.rel1-x86_64-aarch64-none-linux-gnu" name="cix_opensource__toolchain__gcc" groups="cix" revision="ab23b9ca863c4ac3e088745b941d703143b3deed" upstream="arm-gnu-toolchain-12.3.rel1-x86_64-aarch64-none-linux-gnu" base="" />
   <project path="tools/gcc/gcc" name="cix_opensource__toolchain__gcc" groups="cix" revision="83577b5058d7d379733a410c9e7c4cb66b4d8015" upstream="ubuntu-9.4.0" base="" />
   <project path="tools/gcc/gcc-arm-10.2-2020.11-x86_64-aarch64-none-elf" name="cix_opensource__toolchain__gcc" groups="cix" revision="bc3f28dea4a736fc8ca9b8e5b2958064c5257b9e" upstream="arm-10.2-2020.11-x86_64-aarch64-none-elf" base="" />
   <project path="tools/gcc/gcc-arm-none-eabi-10.3-2021.10-x86_64-linux" name="cix_opensource__toolchain__gcc" groups="cix" revision="f3e29259a3d4f2fe51d5b8a80d710826b95b9482" upstream="arm-none-eabi-10.3-2021.10-x86_64-linux" base="" />
+  <project path="debs" name="debs" remote="bearkey" groups="cix" revision="25q4_bq8180_release" upstream="25q4_bq8180_release" base="" />
 
 </manifest>
