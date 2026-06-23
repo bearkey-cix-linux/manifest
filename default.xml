@@ -22,7 +22,7 @@
   <project path="component/cix_opensource/os" name="linux_repo__cix_os_src" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
   <project path="component/cix_opensource/vpu/vpu_driver" name="cix_opensource__vpu_driver" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
   <project path="component/cix_proprietary" name="cix_proprietary__cix_proprietary" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
-  <project path="debian12" name="bearkey-cix-linux" remote="bearkey"  groups="cix" revision="25q4_bq8180_release" upstream="25q4_bq8180_release" base="" />
+  <project path="debian12" name="linux_repo-cix_debian12" remote="bearkey"  groups="cix" revision="25q4_bq8180_release" upstream="25q4_bq8180_release" base="" />
   <project path="linux" name="cix_opensource-linux" remote="bearkey" groups="cix" revision="25q4_bq8180_release" upstream="25q4_bq8180_release" base="ac841aa0596ba9eb1947fd5a71ed69c7147cedca" />
   <project path="tools/cix_binary" name="tools__cix_binary" groups="cix" revision="refs/tags/p1_v1.0.0" upstream="cix_k6.6.89_2025q4" base="" />
   <project path="tools/gcc/arm-gnu-toolchain-12.3.rel1-x86_64-aarch64-none-linux-gnu" name="cix_opensource__toolchain__gcc" groups="cix" revision="ab23b9ca863c4ac3e088745b941d703143b3deed" upstream="arm-gnu-toolchain-12.3.rel1-x86_64-aarch64-none-linux-gnu" base="" />
