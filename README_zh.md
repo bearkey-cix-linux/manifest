@@ -120,7 +120,10 @@ updateres
 
 ```
 source ./build-scripts/envtool.sh
-export USER=root
+
+# 注意：该命令在 Docker 容器编译环境中使用；
+export USER=root 
+
 build all 
 ```
 开始编译
